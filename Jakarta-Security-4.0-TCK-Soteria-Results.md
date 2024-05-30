@@ -3,7 +3,7 @@
 - [x] Product Name, Version and download URL (if applicable):<br/>
   *   [Soteria 4.0.0](https://github.com/eclipse-ee4j/soteria/releases/download/4.0.0-RELEASE/soteria-4.0.0.jar)
   * [Eclipse Glassfish 8.0.0-M6](https://repo1.maven.org/maven2/org/glassfish/main/distributions/glassfish/8.0.0-M6/glassfish-8.0.0-M6.zip) (JDK 21)
-   * [Eclipse Glassfish 8.0.0-JDK-17-M6](https://repo1.maven.org/maven2/org/glassfish/main/distributions/glassfish/8.0.0-JDK17-M6/) (JDK 17)
+   * [Eclipse Glassfish 8.0.0-JDK-17-M6](https://repo1.maven.org/maven2/org/glassfish/main/distributions/glassfish/8.0.0-JDK17-M6/glassfish-8.0.0-JDK17-M6.zip) (JDK 17)
 - [x] Specification Name, Version and download URL:<br/>
   [Jakarta Security, 4.0](https://jakarta.ee/specifications/security/4.0/)
 - [x] TCK Version, digital SHA-256 fingerprint and download URL:<br/>
